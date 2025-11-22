@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  font-family: sans-serif;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+.column_card {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.supervisor_card {
+  width: 350px;
+  height: 250px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 20px #83a6d280;
+  border-radius: 0px 0px 8px 8px;
+  position: relative;
+}
+.supervisor_card::before {
+  content: "";
+  display: block;
+  position: absolute;
+  background-color: #44d3d2;
+  height: 4px;
+  width: 350px;
+  border-radius: 8px 8px 0px 0px;
+}
+.teambuilder_card {
+  width: 350px;
+  height: 250px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 20px #83a6d280;
+  border-radius: 0px 0px 8px 8px;
+  position: relative;
+}
+.teambuilder_card::before {
+  content: "";
+  display: block;
+  position: absolute;
+  background-color: #ea5454;
+  height: 4px;
+  width: 350px;
+  border-radius: 8px 8px 0px 0px;
+}
+.karma_card {
+  width: 350px;
+  height: 250px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 20px #83a6d280;
+  border-radius: 0px 0px 8px 8px;
+  position: relative;
+}
+.karma_card::before {
+  content: "";
+  display: block;
+  position: absolute;
+  background-color: #fcae4a;
+  height: 4px;
+  width: 350px;
+  border-radius: 8px 8px 0px 0px;
+}
+.calculator_card {
+  width: 350px;
+  height: 250px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 20px #83a6d280;
+  border-radius: 0px 0px 8px 8px;
+  position: relative;
+}
+.calculator_card::before {
+  content: "";
+  display: block;
+  position: absolute;
+  background-color: #549ef2;
+  height: 4px;
+  width: 350px;
+  border-radius: 8px 8px 0px 0px;
+}
+.title {
+  font-size: 23px;
+  font-weight: 550;
+  color: #4d4f62;
+  margin-top: 30px;
+  margin-left: 30px;
+}
+.mid_title {
+  font-size: 16px;
+  font-weight: 300;
+  color: #4d4f626f;
+  margin-top: 10px;
+  margin-left: 30px;
+}
+img {
+  margin-left: 250px;
+  margin-top: 55px;
+}
+h1 {
+  font-size: 36px;
+  font-weight: 300;
+  color: #4d4f62;
+}
+h2 {
+  font-size: 36px;
+  font-weight: 550;
+  color: #4d4f62;
+}
+p {
+  font-size: 15px;
+  font-weight: 300;
+  color: #4d4f6284;
+}
+.header {
+  display: flex;
+  text-align: center;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
